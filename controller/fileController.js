@@ -1,6 +1,6 @@
 import multer from "multer";
 import cloudinary from "../config/cloudinary.js";
-import File from "../models/file.js";
+import File from "../models/File.js";
 import sendEmail from "../services/emailService.js";
 
 const storage = multer.memoryStorage();
