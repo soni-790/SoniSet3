@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import dotenv from 'dotenv'
 
 const sendEmail = async (to, subject, text) => {
   try {
